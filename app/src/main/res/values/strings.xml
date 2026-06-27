@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Connect4</string>
+    <string name="connect">Poveži se</string>
+    <string name="server_ip">IP servera</string>
+    <string name="port">Port</string>
+    <string name="username">Korisničko ime</string>
+    <string name="available_players">Dostupni igrači</string>
+    <string name="invite">Pozovi na igru</string>
+    <string name="yes">Da</string>
+    <string name="no">Ne</string>
+</resources>
